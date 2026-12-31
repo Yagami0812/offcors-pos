@@ -301,6 +301,50 @@ h3 {
   font-size: 0.98rem;
 }
 
+/* Testimonials (hidden until real quotes are added) */
+.testimonials {
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.testimonial-grid {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.testimonial {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+}
+
+.testimonial blockquote {
+  margin: 0 0 1rem;
+}
+
+.testimonial blockquote p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.testimonial-name {
+  margin: 0;
+  font-weight: 800;
+}
+
+.testimonial-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
 /* How */
 .how {
   padding: clamp(2.5rem, 6vw, 4.5rem) 0;
@@ -311,7 +355,7 @@ h3 {
   padding: 0;
   margin: 2rem 0 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.2rem;
 }
 
@@ -467,7 +511,8 @@ h3 {
   }
 
   .feature-grid,
-  .steps {
+  .steps,
+  .testimonial-grid {
     grid-template-columns: 1fr;
   }
 }
