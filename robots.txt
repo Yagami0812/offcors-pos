@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://offcors-website.pages.dev/sitemap.xml
+Sitemap: https://offcors-pos.pages.dev/sitemap.xml
