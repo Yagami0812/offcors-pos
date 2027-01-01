@@ -14,7 +14,7 @@ export default function Navbar() {
     <header className="site-header">
       <div className="wrap header-inner">
         <a className="brand" href="/" aria-label="OFFCORS home">
-          <img src="/assets/logo-mark.png" alt="" width="40" height="40" />
+          <img src="/assets/logo-mark.png" alt="" width="40" height="40" loading="eager" decoding="async" />
           <span>OFFCORS</span>
         </a>
 

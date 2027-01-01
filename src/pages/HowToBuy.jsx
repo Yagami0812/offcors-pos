@@ -50,6 +50,28 @@ export default function HowToBuy() {
           </div>
         </div>
       </section>
+
+      <section className="faq" id="questions">
+        <div className="wrap">
+          <h1>Questions before you buy?</h1>
+          <p className="section-lead">Email us and we reply by email.</p>
+          <p><a className="btn btn-ghost" href="mailto:offcors.official@gmail.com?subject=Question%20before%20buying%20OFFCORS">Email a question</a></p>
+        </div>
+      </section>
+
+      <section className="buy" id="updates">
+        <div className="wrap buy-inner">
+          <div className="price-card">
+            <p className="eyebrow">Get updates</p>
+            <p className="price-note">New features and fixes by email. No spam.</p>
+            <a className="btn btn-primary btn-wide" href="mailto:offcors.official@gmail.com?subject=Join%20OFFCORS%20updates">Join by email</a>
+          </div>
+          <div className="buy-info">
+            <h2>Early access</h2>
+            <p className="section-lead">Be one of the first carinderias to use OFFCORS. Email us and we will add you to the list.</p>
+          </div>
+        </div>
+      </section>
     </Layout>
   )
 }

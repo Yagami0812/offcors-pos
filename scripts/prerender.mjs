@@ -12,6 +12,11 @@ const pages = [
   { file: 'features.html', page: 'features' },
   { file: 'how-to-buy.html', page: 'how-to-buy' },
   { file: 'faq.html', page: 'faq' },
+  { file: 'terms.html', page: 'terms' },
+  { file: 'setup.html', page: 'setup' },
+  { file: 'changelog.html', page: 'changelog' },
+  { file: '404.html', page: 'not-found' },
+  { file: 'tl.html', page: 'tl' },
 ]
 
 for (const { file, page } of pages) {
