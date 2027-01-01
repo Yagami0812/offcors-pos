@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { hydrateRoot } from 'react-dom/client'
 import Home from './pages/Home.jsx'
 import Features from './pages/Features.jsx'
 import HowToBuy from './pages/HowToBuy.jsx'
@@ -11,8 +12,14 @@ const rootEl = document.getElementById('root')
 const name = rootEl?.dataset.page || 'home'
 const Page = pages[name] || Home
 
-createRoot(rootEl).render(
+const app = (
   <StrictMode>
     <Page />
-  </StrictMode>,
+  </StrictMode>
 )
+
+if (rootEl && rootEl.hasChildNodes()) {
+  hydrateRoot(rootEl, app)
+} else {
+  createRoot(rootEl).render(app)
+}
