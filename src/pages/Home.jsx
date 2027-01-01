@@ -6,14 +6,14 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-inner">
           <div className="hero-copy">
-            <p className="eyebrow">Offline POS for Android</p>
-            <h1>Run your food business.<br /><span className="accent">Even with no internet.</span></h1>
+            <p className="eyebrow">Offline POS for Mobile and Tablets</p>
+            <h1>Run your business.<br /><span className="accent">OFFLINE.</span></h1>
             <p className="lead">
-              OFFCORS lets your carinderia, silog house or small restaurant take orders, print receipts,
+              OFFCORS lets your business take orders, print receipts,
               track stock and see daily sales. All data stays on your phone.
             </p>
             <div className="hero-actions">
-              <a className="btn btn-primary" href="/how-to-buy">Buy OFFCORS — $159</a>
+              <a className="btn btn-primary" href="/how-to-buy">Buy OFFCORS — $155</a>
               <a className="btn btn-ghost" href="/features">See what it does</a>
             </div>
           </div>

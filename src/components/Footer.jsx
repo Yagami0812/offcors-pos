@@ -6,7 +6,7 @@ export default function Footer() {
           <img src="/assets/logo-mark.png" alt="" width="28" height="28" />
           <span>OFFCORS</span>
         </div>
-        <p>Offline POS for small food businesses in the Philippines.</p>
+        <p>Offline POS for businesses.</p>
         <p><a href="mailto:offcors.official@gmail.com">offcors.official@gmail.com</a></p>
         <p className="copyright">© 2026 OFFCORS</p>
       </div>
