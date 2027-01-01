@@ -1,7 +1,7 @@
 import Layout from '../components/Layout.jsx'
 
 const steps = [
-  { n: 1, title: 'Pay $159', text: 'Use the Wise button on this page. You can pay with card, GCash, Maya or bank transfer. Pay only through the link on this page.' },
+  { n: 1, title: 'Pay $155', text: 'Use the Wise button on this page. You can pay with card, GCash, Maya or bank transfer. Pay only through the link on this page.' },
   { n: 2, title: 'Send your receipt', text: 'Email your payment receipt to offcors.official@gmail.com.' },
   { n: 3, title: 'We check your payment', text: 'We confirm that the payment arrived and the amount is correct. We email you if anything is missing.' },
   { n: 4, title: 'Install and activate', text: 'After we confirm your payment, we send you the app file and a license key for your device. Open the app, enter the key, and set up your business.' },
